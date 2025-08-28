@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Pure Natural Honey",
+    "price": "$25 / 500g",
+    "img": "https://i.pinimg.com/736x/4c/7a/2e/4c7a2e478a1765dc2444e351485d75c7.jpg",
+    "description": "Collected fresh from natural hives, this honey is raw, unprocessed, and packed with nutrients.",
+    "qualities": ["100% Pure & Organic", "Rich in Antioxidants", "Boosts Immunity", "Natural Energy Source", "No Added Sugar or Preservatives"],
+    "source": "Collected from Sundarbans, Bangladesh"
+  },
+  {
+    "id": 2,
+    "name": "Mustard Flower Honey",
+    "price": "$20 / 500g",
+    "img": "https://i.pinimg.com/1200x/d3/f7/b5/d3f7b5ccdede3e1179d7d669157b03f3.jpg",
+    "description": "Harvested from mustard fields, this honey has a mild taste and is highly nutritious.",
+    "qualities": ["Rich in Minerals & Vitamins", "Natural Remedy for Cough & Cold", "Helps Digestion", "Energy Booster"],
+    "source": "Collected from Rajshahi Mustard Fields, Bangladesh"
+  },
+  {
+    "id": 3,
+    "name": "Wildflower Honey",
+    "price": "$22 / 500g",
+    "img": "https://i.pinimg.com/1200x/f7/b2/ad/f7b2adc9784dfe0d385d853ed9a47aa1.jpg",
+    "description": "Collected from wildflower fields, this honey has a unique taste and a variety of nutrients.",
+    "qualities": ["100% Natural", "Boosts Immunity", "Rich in Enzymes", "Supports Digestive Health"],
+    "source": "Collected from Chittagong Hill Tracts, Bangladesh"
+  },
+  {
+    "id": 4,
+    "name": "Acacia Honey",
+    "price": "$28 / 500g",
+    "img": "https://i.pinimg.com/736x/3e/63/2c/3e632c92747ff0698353ed3a8d5494ef.jpg",
+    "description": "Light-colored and delicate, this honey comes from Acacia flowers with a mild flavor.",
+    "qualities": ["Light & Clear", "Rich in Antioxidants", "Promotes Healthy Skin", "Natural Sweetener"],
+    "source": "Collected from Sylhet, Bangladesh"
+  },
+  {
+    "id": 5,
+    "name": "Eucalyptus Honey",
+    "price": "$24 / 500g",
+    "img": "https://i.pinimg.com/736x/5b/a7/6c/5ba76c92e35c2f4563f048d39b5e0eba.jpg",
+    "description": "Eucalyptus honey has a distinct taste and is known for its medicinal properties.",
+    "qualities": ["Supports Respiratory Health", "Rich in Minerals", "Natural Energy Source", "Helps Fight Cough"],
+    "source": "Collected from Tangail, Bangladesh"
+  },
+  {
+    "id": 6,
+    "name": "Linden Honey",
+    "price": "$26 / 500g",
+    "img": "https://i.pinimg.com/1200x/88/3d/3f/883d3fa14d724081206e6d7c55e7c0d8.jpg",
+    "description": "Aromatic honey from linden trees with a smooth texture and mild taste.",
+    "qualities": ["Aromatic & Mild Taste", "Boosts Relaxation", "Rich in Nutrients", "Supports Immune System"],
+    "source": "Collected from Tangail & Mymensingh, Bangladesh"
+  },
+  {
+    "id": 7,
+    "name": "Sunflower Honey",
+    "price": "$23 / 500g",
+    "img": "https://i.pinimg.com/1200x/e4/82/fa/e482fad54e3f7281ae83dd8dfef5b334.jpg",
+    "description": "Light and fragrant honey collected from sunflower fields, rich in nutrients.",
+    "qualities": ["Light & Fragrant", "Rich in Antioxidants", "Boosts Energy", "Supports Immunity"],
+    "source": "Collected from Bogura, Bangladesh"
+  },
+  {
+    "id": 8,
+    "name": "Orange Blossom Honey",
+    "price": "$27 / 500g",
+    "img": "https://i.pinimg.com/736x/e2/c2/cb/e2c2cb706691372baec7285ac0ac9228.jpg",
+    "description": "A sweet and aromatic honey from orange blossoms with natural nutrients.",
+    "qualities": ["Sweet & Aromatic", "Rich in Vitamins", "Supports Digestive Health", "Natural Energy Source"],
+    "source": "Collected from Jessore, Bangladesh"
+  },
+  {
+    "id": 9,
+    "name": "Clover Honey",
+    "price": "$21 / 500g",
+    "img": "https://i.pinimg.com/564x/6d/7f/5a/6d7f5a3f1e7d8c5a3c7f2a1d3b4f5a6c.jpg",
+    "description": "Mild taste honey from clover flowers, perfect for daily consumption.",
+    "qualities": ["Mild Taste", "Rich in Nutrients", "Boosts Immunity", "Natural Sweetener"],
+    "source": "Collected from Khulna, Bangladesh"
+  },
+  {
+    "id": 10,
+    "name": "Tea Tree Honey",
+    "price": "$25 / 500g",
+    "img": "https://i.pinimg.com/736x/41/de/37/41de378b9695b6298a9f79693382fa47.jpg",
+    "description": "Honey from tea tree blossoms, known for its medicinal properties.",
+    "qualities": ["Rich in Antioxidants", "Supports Immunity", "Natural Remedy for Cold", "Energy Booster"],
+    "source": "Collected from Rangpur, Bangladesh"
+  },
+  {
+    "id": 11,
+    "name": "Buckwheat Honey",
+    "price": "$28 / 500g",
+    "img": "https://i.pinimg.com/736x/c9/c9/4b/c9c94b4957702dcb5ed06136a52b16cc.jpg",
+    "description": "Dark and strong-flavored honey, packed with nutrients and antioxidants.",
+    "qualities": ["Dark & Strong Flavor", "Rich in Nutrients", "Boosts Immunity", "Supports Digestion"],
+    "source": "Collected from Mymensingh, Bangladesh"
+  },
+  {
+    "id": 12,
+    "name": "Alfalfa Honey",
+    "price": "$22 / 500g",
+    "img": "https://i.pinimg.com/736x/27/af/d7/27afd749fe3e431fbd7f8abfcf358cd7.jpg",
+    "description": "Light and smooth honey harvested from alfalfa flowers, rich in enzymes.",
+    "qualities": ["Light & Smooth", "Rich in Enzymes", "Boosts Energy", "Supports Immune System"],
+    "source": "Collected from Pabna, Bangladesh"
+  },
+  {
+    "id": 13,
+    "name": "Heather Honey",
+    "price": "$30 / 500g",
+    "img": "https://i.pinimg.com/736x/72/74/4b/72744bd9079b75e2e670502e8e3f68a8.jpg",
+    "description": "Aromatic honey from heather flowers with a rich taste and nutrients.",
+    "qualities": ["Aromatic & Rich Taste", "Rich in Minerals", "Supports Immunity", "Natural Energy Source"],
+    "source": "Collected from Sylhet, Bangladesh"
+  },
+  {
+    "id": 14,
+    "name": "Manuka Honey",
+    "price": "$35 / 500g",
+    "img": "https://i.pinimg.com/736x/89/e3/9c/89e39c475524adf10944b7f79088e35c.jpg",
+    "description": "Premium honey known for its medicinal properties and unique taste.",
+    "qualities": ["Premium & Medicinal", "Boosts Immunity", "Rich in Antioxidants", "Supports Digestive Health"],
+    "source": "Imported from New Zealand"
+  },
+  {
+    "id": 15,
+    "name": "Chestnut Honey",
+    "price": "$26 / 500g",
+    "img": "https://i.pinimg.com/736x/92/16/3a/92163a3a209e9c4e925dda88b09ed88b.jpg",
+    "description": "Strong flavored honey collected from chestnut trees, very rich in nutrients.",
+    "qualities": ["Strong Flavor", "Rich in Nutrients", "Supports Immunity", "Natural Energy Source"],
+    "source": "Collected from Rangamati, Bangladesh"
+  }
+]
